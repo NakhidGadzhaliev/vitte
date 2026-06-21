@@ -1,0 +1,13 @@
+SimpleAnalysis_project/
+├── main.py
+├── requirements.txt
+├── README.md
+├── data/
+│   ├── dataset.csv
+│   └── dataframe.csv
+├── results/
+│   └── statistics.txt
+└── plots/
+    ├── line_plot.png
+    ├── histogram.png
+    └── sorted_plot.png
